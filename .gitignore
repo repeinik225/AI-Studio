@@ -1,0 +1,79 @@
+# Windows and editor files
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.vs/
+.vscode/
+.idea/
+*.swp
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+
+# Logs and local user databases
+*.log
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.envrc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+*.egg-info/
+
+# Node and frontend build products
+node_modules/
+.next/
+.nuxt/
+.svelte-kit/
+.vite/
+/coverage/
+/dist/
+/build/
+
+# Rust / Tauri build output (keep Cargo.lock for applications)
+target/
+src-tauri/gen/schemas/
+
+# Model weights and checkpoints, including LoRA weights
+# Reviewed small test fixtures may be added explicitly with git add -f.
+*.gguf
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+/data/models/
+/data/checkpoints/
+/data/loras/
+/models/
+/checkpoints/
+/loras/
+
+# Local generated content and user data
+/outputs/
+/output/
+/data/outputs/
+/data/chats/
