@@ -14,7 +14,7 @@ A local desktop AI studio for Windows with managed language models and image gen
 
 ## Project boundaries
 
-The primary mode is a local desktop application. An optional web interface is planned, disabled by default, with authenticated access limited to the local network. Remote access over the internet is out of scope. Internal services are intended to bind to loopback and not be exposed directly to the LAN.
+The primary mode is a local desktop application. Optional browser access from devices on the local network may be added later and will be disabled by default. If implemented, users will be able to choose whether authentication is required. Remote access over the internet is out of scope. Internal services must remain bound to loopback; only an explicitly enabled LAN-facing interface may accept local network connections.
 
 Source code and future releases are intended for publication on GitHub. Model weights, user data, and secrets must not be committed to the repository.
 
