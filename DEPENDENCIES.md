@@ -1,12 +1,12 @@
-# Реестр зависимостей и ресурсов
+# Dependency and resource register
 
-Начальный реестр пуст: приложение и его зависимости ещё не добавлены. Планируемые интеграции не являются подтверждённым составом сборки.
+The initial register is empty: the application and its dependencies have not yet been added. Planned integrations are not a confirmed part of any build.
 
-| Компонент / ресурс | Тип | Версия / commit | Источник | Лицензия | Способ доставки и статус проверки |
+| Component / resource | Type | Version / commit | Source | License | Delivery method and review status |
 | --- | --- | --- | --- | --- | --- |
 
-При выборе зависимостей следует учитывать прямые и транзитивные компоненты, платформенные бинарники и отдельно загружаемые runtime. Для каждой распространяемой версии ComfyUI необходимо проверять соответствующие исходники, изменения и остальные применимые условия GPL; требования зависят от фактического способа распространения.
+When selecting dependencies, account for direct and transitive components, platform binaries, and separately downloaded runtimes. For each distributed version of ComfyUI, review the corresponding source code, modifications, and other applicable GPL requirements; obligations depend on the actual distribution method.
 
-Код, модели, workflow, LoRA и custom nodes проверяются отдельно: установить происхождение, версию, хеш, лицензию, условия использования и право распространения. Неизвестные условия требуют проверки до включения в поставку. Не размещайте модельные веса, секреты или пользовательские данные в репозитории.
+Review code, models, workflows, LoRAs, and custom nodes separately: establish their provenance, version, hash, license, terms of use, and distribution rights. Unknown terms require review before inclusion in a distribution. Do not place model weights, secrets, or user data in the repository.
 
-Перед публикацией релиза планируется проверка состава и лицензий, формирование SBOM и обновление [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). Реестр не заменяет тексты лицензий или проверку фактического артефакта.
+Before publishing a release, the project plans to review its contents and licenses, generate an SBOM, and update [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). This register does not replace license texts or an inspection of the actual artifact.

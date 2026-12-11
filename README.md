@@ -1,27 +1,23 @@
 # AI-Studio
 
-Локальная desktop ИИ-студия для Windows с управляемыми языковыми моделями и генерацией изображений через ComfyUI.
+A local desktop AI studio for Windows with managed language models and image generation through ComfyUI.
 
-**Статус: ранняя разработка, приложение пока не готово к использованию.** Этот репозиторий пока содержит только базовые файлы проекта; описанные ниже возможности ещё не реализованы.
+**Status: early development; the application is not yet ready for use.** There is currently no runnable application in this repository. The capabilities described below have not yet been implemented.
 
-## Направления проекта
+## Project direction
 
-- Desktop-приложение для Windows 10/11 с единым интерфейсом для локальных моделей и генерации изображений.
-- Управление установкой и жизненным циклом llama.cpp и ComfyUI из приложения; ComfyUI — планируемый единственный движок генерации изображений.
-- Чат с локальными языковыми моделями, переносимость истории и расширяемые адаптеры языковых runtime.
-- Работа с файлами, инструментами и агентными сценариями с контролем разрешений; изоляция запуска кода рассматривается как отдельный этап.
-- Учёт лицензий и условий распространения стороннего кода, моделей, workflow, LoRA и custom nodes.
+- A Windows 10/11 desktop application with a unified interface for local models and image generation.
+- Application-managed installation and lifecycle of llama.cpp and ComfyUI; ComfyUI is the only planned image generation engine.
+- Chat with local language models, portable chat history, and extensible language runtime adapters.
+- File, tool, and agent workflows with permission controls; isolated code execution is considered a separate phase.
+- Tracking licenses and distribution terms for third-party code, models, workflows, LoRAs, and custom nodes.
 
-## Границы проекта
+## Project boundaries
 
-Основной режим — локальное desktop-приложение. Web-интерфейс рассматривается как необязательная функция, выключенная по умолчанию, с доступом только из локальной сети и аутентификацией. Удалённый доступ через интернет не входит в проект. Планируется ограничить доступ к внутренним сервисам loopback-интерфейсом и не открывать их напрямую в LAN.
+The primary mode is a local desktop application. An optional web interface is planned, disabled by default, with authenticated access limited to the local network. Remote access over the internet is out of scope. Internal services are intended to bind to loopback and not be exposed directly to the LAN.
 
-Исходники и будущие релизы предназначены для публикации на GitHub. Модельные веса, пользовательские данные и секреты не должны попадать в репозиторий.
+Source code and future releases are intended for publication on GitHub. Model weights, user data, and secrets must not be committed to the repository.
 
-## Лицензия и зависимости
+## License and dependencies
 
-Собственный код проекта распространяется на условиях **GNU GPL версии 3 или любой более поздней версии** (SPDX: `GPL-3.0-or-later`); полный текст версии 3 — в [LICENSE](LICENSE). У сторонних компонентов и ресурсов могут быть собственные условия: см. [DEPENDENCIES.md](DEPENDENCIES.md) и [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
-
----
-
-Local desktop AI studio for Windows, planned to manage language models and image generation through ComfyUI. Early development; the application is not yet usable.
+The project's own code is licensed under **GNU GPL version 3 or any later version** (SPDX: `GPL-3.0-or-later`); the full version 3 text is in [LICENSE](LICENSE). Third-party components and resources may have their own terms; see [DEPENDENCIES.md](DEPENDENCIES.md) and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).

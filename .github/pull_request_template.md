@@ -1,11 +1,11 @@
-## Что изменено
+## What changed
 
-## Зачем
+## Why
 
-## Проверка
+## Verification
 
-- [ ] Проверил изменения или объяснил, почему проверка неприменима
-- [ ] Не добавил секреты, пользовательские данные или модельные веса
-- [ ] Учёл лицензии и уведомления для новых сторонних компонентов, если применимо
+- [ ] I tested the changes or explained why testing does not apply
+- [ ] I did not add secrets, user data, or model weights
+- [ ] I considered licenses and notices for new third-party components, if applicable
 
-## Связанные задачи
+## Related issues

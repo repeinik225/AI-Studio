@@ -1,13 +1,13 @@
 ---
-name: Предложение функции
-about: Предложить улучшение проекта
+name: Feature request
+about: Suggest an improvement to the project
 labels: enhancement
 ---
 
-## Задача или проблема
+## Task or problem
 
-## Предлагаемое решение
+## Proposed solution
 
-## Альтернативы и дополнительный контекст
+## Alternatives and additional context
 
-Не публикуйте ключи, личные данные или пользовательские чаты.
+Do not post keys, personal data, or user chats.
