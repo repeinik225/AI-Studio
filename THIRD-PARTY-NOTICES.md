@@ -1,10 +1,10 @@
-# Уведомления о сторонних компонентах
+# Third-party notices
 
-Начальный реестр пуст: сторонние компоненты ещё не включены в репозиторий или релиз. Упоминание проекта в README не означает, что он уже поставляется в составе приложения.
+The initial register is empty: no third-party components have yet been included in the repository or a release. Mentioning a project in the README does not mean it is already distributed with the application.
 
-При добавлении или распространении компонента следует зафиксировать его название, точную версию или commit, источник, правообладателей, лицензию и необходимые уведомления; тексты лицензий и copyright сохраняются в соответствии с их условиями. Фактический состав каждой сборки необходимо проверять отдельно.
+When adding or distributing a component, record its name, exact version or commit, source, copyright holders, license, and required notices. Preserve license texts and copyright notices as required by their terms. The actual contents of each build must be reviewed separately.
 
-| Компонент | Версия / commit | Источник | Лицензия и уведомления |
+| Component | Version / commit | Source | License and notices |
 | --- | --- | --- | --- |
 
-Лицензии кода, моделей, workflow, LoRA и custom nodes учитываются отдельно. Для сторонних данных и ресурсов необходимо проверить право использования и распространения; лицензия собственного кода проекта автоматически на них не распространяется. См. также [DEPENDENCIES.md](DEPENDENCIES.md).
+Licenses for code, models, workflows, LoRAs, and custom nodes are tracked separately. Verify the rights to use and distribute third-party data and resources; the license for the project's own code does not automatically apply to them. See also [DEPENDENCIES.md](DEPENDENCIES.md).

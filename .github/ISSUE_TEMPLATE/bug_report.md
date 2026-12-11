@@ -1,20 +1,20 @@
 ---
-name: Сообщение об ошибке
-about: Сообщить о проблеме в проекте
+name: Bug report
+about: Report a problem with the project
 labels: bug
 ---
 
-## Описание ошибки
+## Bug description
 
-## Шаги воспроизведения
+## Steps to reproduce
 1.
 
-## Ожидаемое и фактическое поведение
+## Expected and actual behavior
 
-## Окружение
-- Версия Windows:
-- Версия приложения или commit:
+## Environment
+- Windows version:
+- Application version or commit:
 
-## Дополнительные сведения
+## Additional information
 
-Не публикуйте ключи, личные данные, чаты или другую конфиденциальную информацию.
+Do not post keys, personal data, chats, or other confidential information.
